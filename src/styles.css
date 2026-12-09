@@ -288,3 +288,67 @@ svg text { font-family: inherit; }
   .sug-comidas { grid-template-columns: 1fr; }
   .heroe h2 { font-size: 33px; }
 }
+
+/* ---------- v2: Perfil / Menú / Control / Configuración ---------- */
+.segmento { display: flex; gap: 6px; background: #e9eae2; padding: 5px; border-radius: 14px; margin-bottom: 18px; flex-wrap: wrap; }
+.segmento button {
+  flex: 1 1 0; min-width: 0; border: none; background: transparent; padding: 10px 12px; border-radius: 10px; cursor: pointer;
+  font-family: inherit; font-size: 14.5px; font-weight: 600; color: #4b5a52; white-space: nowrap;
+}
+.segmento button:hover { background: rgba(255,255,255,.6); }
+.segmento button.activo { background: #fff; color: var(--verde-osc); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+
+.estimar { margin-top: 12px; background: #f8f8f3; border-radius: 12px; padding: 10px 14px; }
+.estimar summary { cursor: pointer; color: var(--prot); font-weight: 600; font-size: 14px; }
+.plan-asignado { background: var(--verde-tinte); border-radius: 14px; padding: 14px 16px; }
+.plan-asignado .et { font-size: 13px; color: #3e4c44; }
+.plan-asignado .cifra { font-size: 38px; }
+.aviso-perfil { max-width: 560px; }
+.enlace { border: none; background: none; padding: 0; color: var(--prot); font-family: inherit; font-size: inherit; cursor: pointer; text-decoration: underline; text-transform: capitalize; }
+
+/* Control diario */
+.fecha-nav { display: flex; align-items: center; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.fecha-sel { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.fecha-sel span { font-size: 12px; font-weight: 700; color: var(--prot); text-transform: uppercase; letter-spacing: 1px; }
+.fecha-sel input { text-align: center; }
+.resumen-dia { display: flex; gap: 24px; align-items: center; margin-top: 16px; }
+.anillo-dia {
+  --pct: 0; --col: var(--prot);
+  flex: 0 0 auto; width: 150px; height: 150px; border-radius: 50%;
+  background: conic-gradient(var(--col) calc(var(--pct) * 1%), #e9eae2 0);
+  display: grid; place-items: center;
+}
+.anillo-dia > div { width: 120px; height: 120px; border-radius: 50%; background: #fff; display: grid; place-content: center; text-align: center; }
+.anillo-dia b { font-size: 28px; color: var(--verde-osc); line-height: 1; }
+.anillo-dia small { font-size: 12px; color: var(--suave); margin-top: 4px; }
+.resumen-datos { flex: 1; min-width: 0; }
+.resumen-datos .kpi { margin-bottom: 6px; }
+
+.tiempo-dia .td-cab { margin-bottom: 6px; }
+.tabla-dia td { padding: 8px 6px; }
+.tabla-dia td small { display: block; color: var(--suave); font-size: 12px; font-weight: 400; }
+.tabla-dia td.n small { display: inline; margin-left: 4px; }
+.tabla-dia input[type=number] { width: 70px; padding: 6px 8px; }
+.buscador { margin-top: 10px; position: relative; }
+.sugs-lista { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.sugs-lista button {
+  display: flex; justify-content: space-between; gap: 10px; align-items: baseline; text-align: left;
+  border: 1px solid var(--borde); background: #fff; border-radius: 10px; padding: 9px 12px; cursor: pointer; font-family: inherit; font-size: 14px; color: var(--texto);
+}
+.sugs-lista button:hover, .sugs-lista button:focus { background: var(--verde-tinte); border-color: #c9d9bf; outline: none; }
+.sugs-lista button small { color: var(--suave); font-size: 12px; white-space: nowrap; }
+.sugs-lista button.nuevo { border-style: dashed; color: var(--prot); font-weight: 600; }
+.form-agregar { margin-top: 10px; background: #f8f8f3; border: 1px solid var(--borde); border-radius: 14px; padding: 14px; }
+.fa-nombre { font-weight: 700; color: var(--verde-osc); font-size: 15.5px; margin-bottom: 10px; }
+.fa-fila { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.fa-prev { margin: 12px 0; font-size: 14px; color: var(--suave); }
+.fa-prev b { color: var(--verde-osc); font-size: 17px; }
+
+@media (max-width: 760px) {
+  .segmento button { flex: 1 1 100%; white-space: normal; }
+  .resumen-dia { flex-direction: column; gap: 12px; align-items: stretch; }
+  .anillo-dia { margin: 0 auto; }
+  .sugs-lista button { flex-direction: column; gap: 2px; }
+  .sugs-lista button small { white-space: normal; }
+  .tabla-dia input[type=number] { width: 58px; }
+}

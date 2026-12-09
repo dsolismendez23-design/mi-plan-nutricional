@@ -1,6 +1,6 @@
 // Funciona sin internet: primero intenta la red (para recibir actualizaciones) y si no hay, usa la copia guardada.
-const CACHE = 'mi-plan-v1';
-const ARCHIVOS = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+const CACHE = 'mi-plan-v2';
+const ARCHIVOS = ['./', 'index.html', 'styles.css', 'alimentos.js', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
