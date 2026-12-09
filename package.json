@@ -1,7 +1,7 @@
 {
   "name": "plan-alimentacion-1300",
   "productName": "Plan de Alimentación",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Organización y seguimiento de un plan de alimentación (1300 kcal por defecto): calculadora, menús de 4 tiempos, comparación, lista de compras y registro",
   "main": "main.js",
   "author": "Diana",
