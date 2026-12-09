@@ -1,0 +1,34 @@
+{
+  "name": "plan-alimentacion-1300",
+  "productName": "Plan de Alimentación",
+  "version": "1.2.0",
+  "description": "Organización y seguimiento de un plan de alimentación (1300 kcal por defecto): calculadora, menús de 4 tiempos, comparación, lista de compras y registro",
+  "main": "main.js",
+  "author": "Diana",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.diana.planalimentacion",
+    "productName": "Plan de Alimentación",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["main.js", "preload.js", "src/**/*", "package.json"],
+    "win": { "target": ["nsis", "portable"], "icon": "build/icon.png" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Plan de Alimentación",
+      "artifactName": "Plan-Alimentacion-Instalador-${version}.${ext}"
+    },
+    "portable": { "artifactName": "Plan-Alimentacion-Portable-${version}.${ext}" }
+  }
+}

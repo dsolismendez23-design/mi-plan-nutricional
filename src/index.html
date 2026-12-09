@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de Alimentación</title>
+<meta name="theme-color" content="#1f4535">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mi Plan">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="barra">
+  <div class="marca">
+    <span class="logo">✿</span>
+    <div>
+      <h1>Mi Plan Nutricional</h1>
+      <p id="resumenCabecera" class="sub">Planificador personal</p>
+    </div>
+  </div>
+  <nav id="pestanas">
+    <button data-tab="perfil">Perfil</button>
+    <button data-tab="calc" class="activa">Resumen</button>
+    <button data-tab="sugerencias">Menú</button>
+    <button data-tab="menu">Menú del día</button>
+    <button data-tab="menus">Mis menús</button>
+    <button data-tab="compras">Compras</button>
+    <button data-tab="registro">Registro</button>
+    <button data-tab="control">Control</button>
+    <button data-tab="alimentos">Alimentos</button>
+    <button data-tab="datos">Respaldo</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-perfil" class="tab"></section>
+  <section id="tab-calc" class="tab activa"></section>
+  <section id="tab-sugerencias" class="tab"></section>
+  <section id="tab-control" class="tab"></section>
+  <section id="tab-menu" class="tab"></section>
+  <section id="tab-menus" class="tab"></section>
+  <section id="tab-compras" class="tab"></section>
+  <section id="tab-registro" class="tab"></section>
+  <section id="tab-alimentos" class="tab"></section>
+  <section id="tab-datos" class="tab"></section>
+</main>
+
+<div id="aviso" class="aviso"></div>
+<script src="app.js"></script>
+</body>
+</html>
